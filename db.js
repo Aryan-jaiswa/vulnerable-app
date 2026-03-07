@@ -12,7 +12,7 @@ function getUser(id) {
   // ❌ SQL INJECTION VULNERABILITY
   const query = "SELECT * FROM users WHERE id=" + id;
 
-  return connection.query(query);
+db.query('SELECT * FROM users WHERE id=?',[id])
 }
 
 module.exports = { getUser };

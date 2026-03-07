@@ -3,7 +3,7 @@ function renderUserInput(input) {
   const element = document.getElementById("output");
 
   // ❌ XSS VULNERABILITY
-  element.innerHTML = input;
+// TODO: Manual fix required
 
 }
 
