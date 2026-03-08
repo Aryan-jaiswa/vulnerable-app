@@ -1,14 +1,14 @@
 const express = require("express");
 const { exec } = require("child_process");
 
-const app = express();
+// TODO: Manual fix required
 
 app.get("/ping", (req, res) => {
 
   const host = req.query.host;
 
   // ❌ COMMAND INJECTION
-  exec("ping " + host, (err, stdout) => {
+// Avoid exec(). Use execFile() or spawn()
 
     res.send(stdout);
 
